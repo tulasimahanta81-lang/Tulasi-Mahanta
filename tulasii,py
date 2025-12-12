@@ -1,0 +1,8 @@
+detailst={
+    "name":"Tulasi",,
+    "age": "25",
+    "address": "keonjhar"
+   "year" : 2000
+}
+    x=deyailst["name"]
+}

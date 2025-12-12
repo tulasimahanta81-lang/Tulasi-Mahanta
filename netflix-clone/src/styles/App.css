@@ -1,0 +1,13 @@
+/* App Container */
+.app {
+    position: relative;
+    min-height: 100vh;
+    background-color: #141414;
+}
+
+.movie-rows {
+    position: relative;
+    z-index: 1;
+    margin-top: -150px;
+    padding-bottom: 50px;
+}
